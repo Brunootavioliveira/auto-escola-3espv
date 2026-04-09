@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: auto-escola-3espv
+  datasource:
+    url: jdbc:postgresql://localhost:8080/autoescola3espv
+    username: root
+    password: fiap
+server:
+  port: 8080
